@@ -20,8 +20,8 @@ const TrackForm = ({ setFormIsShown, selectedTrack }) => {
         return (
             {
                 _id: selectedTrack._id,
-                title: selectedTrack.title,
-                artist: selectedTrack.artist
+                title: selectedTrack.title || '',
+                artist: selectedTrack.artist || ''
             }
         )
     }
